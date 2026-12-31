@@ -69,7 +69,7 @@ The Song also gives advantage on Acrobatics. Its uses come back on a long rest.
 ### Level 6
 - **Extra Attack:** two attacks per action.
 - **Song of the Blades Improved** and **Shattering Grasp Improved** (2d6).
-- **Order Conditioning:** +1 max HP for every level you have.
+- **Order Conditioning:** +1 max HP at this level and each one after it.
 
 ### Level 10
 - **Song of the Blades Greater** and **Shattering Grasp Greater** (3d6).
@@ -77,7 +77,7 @@ The Song also gives advantage on Acrobatics. Its uses come back on a long rest.
 
 ### Level 14
 - **Song of the Blades Mastered** and **Shattering Grasp Mastered** (4d6).
-- **Order Conditioning Improved:** another +1 max HP for every level you have.
+- **Order Conditioning Improved:** +2 max HP per level instead of +1, starting at this level.
 
 ### Level 18
 - **Song of the Blades Perfected** and **Shattering Grasp Perfected** (5d6).
