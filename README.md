@@ -6,8 +6,6 @@ A BG3 wizard subclass specializing in armored combat, wielding an ancient blade 
 
 A wizard subclass that heavily reflavors the Bladesinger, based on a real homebrew class played at the table. The Order of the Shattered Blades takes the martial focus of the Bladesinger and dials it up to 11. Not perfectly balanced by any means and heavily adapted to work in BG3.
 
-> **This is a test build.** It hasn't been fully tested in the game yet, and it includes a "Test: Level Up" button that gives enough experience for level 20. Use a separate save.
-
 ## Install
 
 Quit the game, then:
@@ -92,6 +90,8 @@ The Song also gives advantage on Acrobatics. Its uses come back on a long rest.
 
 - The mod menu shows no picture or description for mods installed this way. The subclass itself has all its art and text.
 - Respec your wizard at Withers if you add the mod to an existing save.
+- The level-up screen doesn't show the extra HP from Order Conditioning until you finish leveling. Your character sheet has the right number.
+- Song of the Blades and Shattering Grasp get new buttons at levels 6, 10, 14 and 18, which replace the old ones.
 
 ## Credits
 
